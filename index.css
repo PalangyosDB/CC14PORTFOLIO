@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ── Custom Portfolio CSS Variables ── */
+:root {
+  --gold:    #d4a853;
+  --dark:    #0d0d14;
+  --surface: #13131e;
+  --border:  #1e1e2e;
+  --text:    #e8e6e0;
+  --muted:   #8884a0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--dark);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ── Hero background ── */
+.hero-bg {
+  background: radial-gradient(ellipse 80% 50% at 60% 30%, #1a1530 0%, var(--dark) 70%);
+}
+
+/* ── Utility layers ── */
+@layer utilities {
+  .font-display          { font-family: 'Playfair Display', serif; }
+  .bg-portfolio-dark     { background-color: var(--dark); }
+  .bg-portfolio-surface  { background-color: var(--surface); }
+  .text-portfolio-text   { color: var(--text); }
+  .text-portfolio-muted  { color: var(--muted); }
+  .text-portfolio-gold   { color: var(--gold); }
+  .bg-portfolio-gold     { background-color: var(--gold); }
+  .text-portfolio-dark   { color: var(--dark); }
+  .border-portfolio-border { border-color: var(--border); }
+  .border-portfolio-gold { border-color: var(--gold); }
+}
